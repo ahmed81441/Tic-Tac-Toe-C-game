@@ -1,0 +1,11 @@
+C:\Users\Ahmed\source\repos\XO\XO\bin\Debug\XO.exe.config
+C:\Users\Ahmed\source\repos\XO\XO\bin\Debug\XO.exe
+C:\Users\Ahmed\source\repos\XO\XO\bin\Debug\XO.pdb
+C:\Users\Ahmed\source\repos\XO\XO\obj\Debug\XO.csproj.AssemblyReference.cache
+C:\Users\Ahmed\source\repos\XO\XO\obj\Debug\XO.Form1.resources
+C:\Users\Ahmed\source\repos\XO\XO\obj\Debug\XO.Properties.Resources.resources
+C:\Users\Ahmed\source\repos\XO\XO\obj\Debug\XO.csproj.GenerateResource.cache
+C:\Users\Ahmed\source\repos\XO\XO\obj\Debug\XO.csproj.CoreCompileInputs.cache
+C:\Users\Ahmed\source\repos\XO\XO\obj\Debug\XO.exe
+C:\Users\Ahmed\source\repos\XO\XO\obj\Debug\XO.pdb
+C:\Users\Ahmed\source\repos\XO\XO\obj\Debug\XO.MainForm.resources
